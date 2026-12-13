@@ -1,0 +1,107 @@
+timestamp,respondent_id,situasi,operasi,status,pengelompokan,buang,catatan
+2026-12-03 22:31:17,R01,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 22:31:17,R01,2,tampilkan,terlambat,tidak_ada,False,"minta daftar, bukan jumlah"
+2026-12-03 22:31:17,R01,3,tampilkan,semua,tidak_ada,False,ambigu: hanya 'cari nama'
+2026-12-03 22:31:17,R01,4,persentase,hadir,tidak_ada,False,ambigu: 'rata-rata kelas' bisa berarti nilai
+2026-12-03 22:31:17,R01,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 22:31:17,R01,6,hitung,terlambat,per_orang,False,"bertanya siapa yang sering telat, bukan per hari"
+2026-12-03 22:31:17,R01,7,lainnya,,,False,di luar domain presensi
+2026-12-03 22:46:46,R02,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 22:46:46,R02,2,hitung,terlambat,tidak_ada,False,
+2026-12-03 22:46:46,R02,3,cek,hadir,tidak_ada,False,
+2026-12-03 22:46:46,R02,4,persentase,hadir,per_kelas,False,
+2026-12-03 22:46:46,R02,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 22:46:46,R02,6,hitung,terlambat,per_hari,False,
+2026-12-03 22:49:45,R03,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 22:49:45,R03,2,hitung,terlambat,tidak_ada,False,
+2026-12-03 22:49:45,R03,3,cek,hadir,tidak_ada,False,
+2026-12-03 22:49:45,R03,4,persentase,hadir,tidak_ada,False,tidak menyebut per kelas
+2026-12-03 22:49:45,R03,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 22:49:45,R03,6,hitung,terlambat,tidak_ada,False,tidak menyebut per hari
+2026-12-03 22:51:49,R04,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 22:51:49,R04,2,hitung,terlambat,tidak_ada,False,
+2026-12-03 22:51:49,R04,3,cek,hadir,tidak_ada,False,
+2026-12-03 22:51:49,R04,4,persentase,hadir,tidak_ada,False,"rata-rata satu kelas, bukan perbandingan"
+2026-12-03 22:51:49,R04,5,hitung,hadir,per_orang,False,"status hadir, bukan tidak hadir"
+2026-12-03 22:51:49,R04,6,hitung,terlambat,per_orang,False,bertanya siapa yang sering telat
+2026-12-03 22:57:12,R05,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 22:57:12,R05,2,hitung,terlambat,tidak_ada,False,
+2026-12-03 22:57:12,R05,3,cek,hadir,tidak_ada,False,
+2026-12-03 22:57:12,R05,4,persentase,hadir,per_kelas,False,
+2026-12-03 22:57:12,R05,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 22:57:12,R05,6,hitung,terlambat,per_hari,False,
+2026-12-03 22:59:19,R06,1,tampilkan,tidak_hadir,tidak_ada,True,menyalin teks soal
+2026-12-03 22:59:19,R06,2,hitung,terlambat,tidak_ada,True,menyalin teks soal
+2026-12-03 22:59:19,R06,3,cek,hadir,tidak_ada,True,menyalin teks soal
+2026-12-03 22:59:19,R06,4,persentase,hadir,per_kelas,True,menyalin teks soal
+2026-12-03 22:59:19,R06,5,hitung,tidak_hadir,per_orang,True,menyalin teks soal
+2026-12-03 22:59:19,R06,6,hitung,terlambat,per_hari,True,menyalin teks soal
+2026-12-03 23:10:33,R07,1,tampilkan,semua,tidak_ada,False,dua permintaan sekaligus (hadir dan tidak hadir + jam)
+2026-12-03 23:10:33,R07,2,hitung,tidak_hadir,tidak_ada,False,"status tidak hadir, bukan terlambat"
+2026-12-03 23:10:33,R07,3,tampilkan,semua,tidak_ada,False,menanyakan jam datang
+2026-12-03 23:10:33,R07,4,persentase,hadir,per_kelas,False,minta kesimpulan tambahan
+2026-12-03 23:10:33,R07,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 23:10:33,R07,6,hitung,terlambat,tidak_ada,False,tidak menyebut per hari
+2026-12-03 23:13:44,R08,1,tampilkan,tidak_hadir,tidak_ada,False,sangat ambigu ('pada mana?')
+2026-12-03 23:13:44,R08,2,hitung,hadir,tidak_ada,False,status hadir
+2026-12-03 23:13:44,R08,3,cek,tidak_hadir,tidak_ada,False,'absen' ambigu (hadir/tidak hadir)
+2026-12-03 23:13:44,R08,4,hitung,tidak_hadir,tidak_ada,False,'absen' ambigu; tidak per kelas
+2026-12-03 23:13:44,R08,5,hitung,tidak_hadir,per_orang,False,'absen' ambigu
+2026-12-03 23:13:44,R08,6,hitung,terlambat,tidak_ada,False,tidak menyebut per hari
+2026-12-03 23:16:28,R09,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 23:16:28,R09,2,hitung,hadir,tidak_ada,False,"status hadir, bukan terlambat"
+2026-12-03 23:16:28,R09,3,cek,hadir,tidak_ada,False,
+2026-12-03 23:16:28,R09,4,persentase,hadir,per_kelas,False,
+2026-12-03 23:16:28,R09,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 23:16:28,R09,6,hitung,terlambat,per_hari,False,
+2026-12-03 23:16:28,R09,7,buang,,,True,bukan pertanyaan (noise)
+2026-12-03 23:38:47,R10,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 23:38:47,R10,2,hitung,tidak_hadir,tidak_ada,False,"status tidak hadir, bukan terlambat"
+2026-12-03 23:38:47,R10,3,cek,hadir,tidak_ada,False,
+2026-12-03 23:38:47,R10,4,persentase,hadir,per_kelas,False,
+2026-12-03 23:38:47,R10,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 23:38:47,R10,6,tampilkan,terlambat,tidak_ada,False,"minta daftar, bukan jumlah per hari"
+2026-12-03 23:38:47,R10,7,lainnya,,,False,di luar domain presensi
+2026-12-03 23:51:57,R11,1,tampilkan,tidak_hadir,tidak_ada,False,"menanyakan alasan ('mengapa'), di luar kemampuan sistem"
+2026-12-03 23:51:57,R11,2,tampilkan,terlambat,tidak_ada,False,"minta daftar, bukan jumlah"
+2026-12-03 23:51:57,R11,3,cek,hadir,tidak_ada,False,
+2026-12-03 23:51:57,R11,4,persentase,hadir,per_kelas,False,
+2026-12-03 23:51:57,R11,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 23:51:57,R11,6,tampilkan,terlambat,tidak_ada,False,"minta daftar, bukan jumlah per hari"
+2026-12-03 23:51:57,R11,7,lainnya,,,False,di luar domain presensi
+2026-12-03 23:55:11,R12,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 23:55:11,R12,2,hitung,semua,tidak_ada,False,dua permintaan sekaligus (hadir dan tidak hadir)
+2026-12-03 23:55:11,R12,3,cek,hadir,tidak_ada,False,
+2026-12-03 23:55:11,R12,4,persentase,hadir,per_kelas,False,
+2026-12-03 23:55:11,R12,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 23:55:11,R12,6,hitung,terlambat,per_hari,False,
+2026-12-03 23:59:38,R13,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-03 23:59:38,R13,2,hitung,terlambat,tidak_ada,False,
+2026-12-03 23:59:38,R13,3,cek,hadir,tidak_ada,False,
+2026-12-03 23:59:38,R13,4,persentase,hadir,per_kelas,False,
+2026-12-03 23:59:38,R13,5,hitung,tidak_hadir,per_orang,False,
+2026-12-03 23:59:38,R13,6,hitung,terlambat,tidak_ada,False,tidak menyebut per hari
+2026-12-04 00:01:30,R14,1,tampilkan,tidak_hadir,tidak_ada,False,"implisit ('kelasku kok sepi ya'), tanpa permintaan jelas"
+2026-12-04 00:01:30,R14,2,hitung,tidak_hadir,tidak_ada,False,"status tidak hadir, bukan terlambat"
+2026-12-04 00:01:30,R14,3,cek,tidak_hadir,tidak_ada,False,"cek tidak hadir, bukan hadir"
+2026-12-04 00:01:30,R14,4,persentase,hadir,tidak_ada,False,tidak menyebut per kelas
+2026-12-04 00:01:30,R14,5,hitung,tidak_hadir,per_orang,False,
+2026-12-04 00:01:30,R14,6,hitung,terlambat,tidak_ada,False,tidak menyebut per hari
+2026-12-04 00:04:01,R15,1,hitung,tidak_hadir,tidak_ada,False,"minta jumlah, bukan daftar"
+2026-12-04 00:04:01,R15,2,hitung,terlambat,tidak_ada,False,
+2026-12-04 00:04:01,R15,3,cek,tidak_hadir,tidak_ada,False,"cek tidak hadir, bukan hadir"
+2026-12-04 00:04:01,R15,4,persentase,hadir,tidak_ada,False,tidak menyebut per kelas
+2026-12-04 00:04:01,R15,5,hitung,tidak_hadir,per_orang,False,
+2026-12-04 00:04:01,R15,6,tampilkan,terlambat,per_kelas,False,bertanya di kelas apa saja
+2026-12-04 00:10:07,R16,1,tampilkan,tidak_hadir,tidak_ada,False,"'absen' ambigu, di sini berarti tidak hadir"
+2026-12-04 00:10:07,R16,2,tampilkan,tidak_hadir,tidak_ada,False,implisit; tidak menyebut terlambat maupun jumlah
+2026-12-04 00:10:07,R16,3,cek,hadir,tidak_ada,False,
+2026-12-04 00:10:07,R16,4,persentase,hadir,per_kelas,False,tidak menyebut persen secara eksplisit
+2026-12-04 00:10:07,R16,5,hitung,tidak_hadir,per_orang,False,frasa tanpa kata kerja; operasi tersirat
+2026-12-04 00:10:07,R16,6,hitung,terlambat,tidak_ada,False,tidak menyebut per hari
+2026-12-04 00:14:14,R17,1,tampilkan,tidak_hadir,tidak_ada,False,
+2026-12-04 00:14:14,R17,2,tampilkan,terlambat,tidak_ada,False,"minta daftar, bukan jumlah"
+2026-12-04 00:14:14,R17,3,cek,hadir,tidak_ada,False,
+2026-12-04 00:14:14,R17,4,persentase,hadir,per_kelas,False,
+2026-12-04 00:14:14,R17,5,hitung,tidak_hadir,per_orang,False,'info ketidakhadiran' bisa juga berarti daftar
+2026-12-04 00:14:14,R17,6,hitung,terlambat,per_hari,False,

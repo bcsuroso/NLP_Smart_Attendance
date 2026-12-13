@@ -1,0 +1,100 @@
+id,text,operasi,status,pengelompokan,sumber
+kue_0000,Siapa aja ya yng ga datng kemarin ?,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0001,Siapa yang tlt minggu llu ?,tampilkan,terlambat,tidak_ada,kuesioner
+kue_0002,Cari nama victor,tampilkan,semua,tidak_ada,kuesioner
+kue_0003,Hitung rata rata kls smt ini,persentase,hadir,tidak_ada,kuesioner
+kue_0004,Coba totalin brp banyak setiap nahasiswa ga hadir dikelas ?,hitung,tidak_hadir,per_orang,kuesioner
+kue_0005,Coba cari sapa yang terlambat terus mingg ini,hitung,terlambat,per_orang,kuesioner
+kue_0006,Sapa yang nilainy paling anjlok ?,lainnya,na,na,kuesioner
+kue_0007,Kemaren siapa aja ya yang tidak datang ke kelas kalkulus?,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0008,Berapa banyak yang Minggu lalu datang terlambat ke kelas kalkulus?,hitung,terlambat,tidak_ada,kuesioner
+kue_0009,Apakah V datang ke kelas kalkulus tadi pagi?,cek,hadir,tidak_ada,kuesioner
+kue_0010,Buat perbandingan kehadiran dari tiap kelas dalam bentuk persen,persentase,hadir,per_kelas,kuesioner
+kue_0011,"Untuk tiap mahasiswa, berapa kali masing2 tidak hadir di kelas kalkulus semester ini?",hitung,tidak_hadir,per_orang,kuesioner
+kue_0012,Berapa jumlah mahasiswa yang terlambat untuk setiap hari di Minggu ini?,hitung,terlambat,per_hari,kuesioner
+kue_0013,Siapa yang kemarin tidak hadir?,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0014,Kemarin ada brp orang yang telat?,hitung,terlambat,tidak_ada,kuesioner
+kue_0015,Apakah (nama mahasiswa) hadir tadi pagi?,cek,hadir,tidak_ada,kuesioner
+kue_0016,tolong ubah tingkat partisipasi menjadi persenan,persentase,hadir,tidak_ada,kuesioner
+kue_0017,Berapa kali masing2 mahasiswa tidak hadir dalam semester ini,hitung,tidak_hadir,per_orang,kuesioner
+kue_0018,berapa total mahasiswa yang telat di minggu ini,hitung,terlambat,tidak_ada,kuesioner
+kue_0019,Coba beritahu siapa aja yang g hadr kmrn ?,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0020,Brp org telat minggu lalu ?,hitung,terlambat,tidak_ada,kuesioner
+kue_0021,Apakah si b hdir tdi pgi ?,cek,hadir,tidak_ada,kuesioner
+kue_0022,Tolong rta rtain kehadrn kelasny selama 1 smt,persentase,hadir,tidak_ada,kuesioner
+kue_0023,Tolong tunjukn total kehadirn mhswa selamacsatu smt ini,hitung,hadir,per_orang,kuesioner
+kue_0024,Tolong tunjukn siapan yang sering terlamabat setiao minggu,hitung,terlambat,per_orang,kuesioner
+kue_0025,kls saya terasa sepi cek siapa sja yg tidak datang di kelas saya,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0026,cek brp bnyk mahasiswa yang dtng terlambat di kelas saya minggu llu,hitung,terlambat,tidak_ada,kuesioner
+kue_0027,periksa mhassiwa bernama victor apakah dia dtng di kelas pagi tdi di sistem ?,cek,hadir,tidak_ada,kuesioner
+kue_0028,pakai data yang di sistem dan bandingkan tiap tingkat kehadiran tiap kelas dalam bentuk presn,persentase,hadir,per_kelas,kuesioner
+kue_0029,rekap data maahsiswa yg di kelasku dan periksa sudah berapa kali mahasiswa sudah tiidk hadir di kelas saya,hitung,tidak_hadir,per_orang,kuesioner
+kue_0030,cek sdh jumlah mahasiswa yang sudah terlapmbat stiap hari di minggi ini,hitung,terlambat,per_hari,kuesioner
+kue_0031,"Tolong cari tahu di mata kuliah ... Yang saya ajar ini, terasa sepi. Tolong cari tahu siapa saja yang Tidak datang Dan siapa saja yang datang beserta waktunya.",tampilkan,semua,tidak_ada,kuesioner
+kue_0032,Saya ingin tahu jumlah mahasiswa yang Tidak datang pada mata kuliah saya minggu lalu.,hitung,tidak_hadir,tidak_ada,kuesioner
+kue_0033,Mahasiswa bernama Ho pada pagi ini datang pukul berapa?,tampilkan,semua,tidak_ada,kuesioner
+kue_0034,"Tolong bandingkan tingkat kehadiran di tiap kelas yang saya ajar dalam bentuk presentase lalu tolong berikan kesimpulannya juga, beserta perhitungannya dengan jelas.",persentase,hadir,per_kelas,kuesioner
+kue_0035,"Cari tahu pada kelas ... Yang saya ajar ini, ada berapa mahasiswa yang Tidak hadir Dan berapa Kali mereka Tidak hadir, pastikan kamu cek dengan benar Dan akurat.",hitung,tidak_hadir,per_orang,kuesioner
+kue_0036,Saya ingin tahu jumlah mahasiswa yang terlambat pada minggu ini,hitung,terlambat,tidak_ada,kuesioner
+kue_0037,Ges pada mana?,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0038,Ming lalu brp msk?,hitung,hadir,tidak_ada,kuesioner
+kue_0039,Woi ta absen lah?,cek,tidak_hadir,tidak_ada,kuesioner
+kue_0040,Brp banyak absen yakk?,hitung,tidak_hadir,tidak_ada,kuesioner
+kue_0041,Klian absen brp yak?,hitung,tidak_hadir,per_orang,kuesioner
+kue_0042,Brp telat tdi,hitung,terlambat,tidak_ada,kuesioner
+kue_0043,Siapa yg gak datang di kelas Enterprise Architecture kemarin?,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0044,Brp jumlah siswa yg datang Minggu lalu?,hitung,hadir,tidak_ada,kuesioner
+kue_0045,Apakah Budi datang tadi pagi?,cek,hadir,tidak_ada,kuesioner
+kue_0046,Buatkan presentase tingkat kehadiran siswa tiap kelas dan bandingkan hasilnya,persentase,hadir,per_kelas,kuesioner
+kue_0047,Buatkan rekap jumlah ketidakhadiran untuk setiap siswa di kelas ini selama satu semester ini.,hitung,tidak_hadir,per_orang,kuesioner
+kue_0048,Tampilkan jumlah data siswa yang terlambat per hari di Minggu ini,hitung,terlambat,per_hari,kuesioner
+kue_0049,siapa aja yang bolos,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0050,brp orang yang bolos,hitung,tidak_hadir,tidak_ada,kuesioner
+kue_0051,apakah hansel masuk kelas?,cek,hadir,tidak_ada,kuesioner
+kue_0052,bandingkan tingkat kehadiran tiap kelas dalam %,persentase,hadir,per_kelas,kuesioner
+kue_0053,"filter mahasiswa yang bolos semester ini, serta tambahakn frekuensi ketidakhadiran masing masing mahasiswa",hitung,tidak_hadir,per_orang,kuesioner
+kue_0054,filter mahasiswa terlambat minggu ini,tampilkan,terlambat,tidak_ada,kuesioner
+kue_0055,"oi bikinin transkrip nilai tiap mahasiswa, setiap mahasiswa 1 pdf",lainnya,na,na,kuesioner
+kue_0056,"Saya dosen yang mengajar kelas kalkulus. Tolong carikan mengapa pada tanggal 3 desember 2026, kelas saya terasa sepi",tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0057,"Saya dosen yang mengajar kelas kalkulus. Saya merasa banyak mahasiswa datang terlambat. Tanpa memberi tahukan namanya, saya ingin untuk mendapatkan datanya untuk siapa saja yang datang terlambat",tampilkan,terlambat,tidak_ada,kuesioner
+kue_0058,Saya dosen yang mengajar kelas kalkulus. Saya diberi tahu bahwa Eza datang ke dalam kelas saya pagi ini. Bisakah pastikan bahwa ia memang datang ke dalam kelas?,cek,hadir,tidak_ada,kuesioner
+kue_0059,Saya dosen yang mengajar kelas kalkulus. Tolong bandingkan tingkat kehadiran tiap kelas dalam bentuk persen,persentase,hadir,per_kelas,kuesioner
+kue_0060,Saya dosen yang mengajar kelas kalkulus. Saya ingin tahu masing masing mahasiswa tidak hadir di dala semester ini berapa kali,hitung,tidak_hadir,per_orang,kuesioner
+kue_0061,Saya dosen yang mengajar kelas kalkulus. Saya ingin tahu untuk minggu ini siapa saja yang datang terlambat.,tampilkan,terlambat,tidak_ada,kuesioner
+kue_0062,"Saya dosen kalkulus, apakah memungkinkan untuk membuat hasil berupa graph untuk kehadiran dari masing masing minggu",lainnya,na,na,kuesioner
+kue_0063,Tolong carikan siapa saja yang nggak datang di kelas saya,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0064,"Saya merasa banyak mahasiswa yang datang terlambat di minggu lalu, saya hanya ingin tahu jumlah yang hadir dan yang tidak hadir untuk kelas minggu lalu",hitung,semua,tidak_ada,kuesioner
+kue_0065,"Eka katanya datang ke dalam kelas Grafis, benarkah?",cek,hadir,tidak_ada,kuesioner
+kue_0066,Tolong buatkan untuk perbandingan di tiap kelas untuk kehadiran masing masing dalam bentuk persentase,persentase,hadir,per_kelas,kuesioner
+kue_0067,Tolong buatkan tabel yang isinya masing masing mahasiswa dan berapa kali mereka tidak hadir di dalam semester ini,hitung,tidak_hadir,per_orang,kuesioner
+kue_0068,Berapa banyak mahasiswa yang terlambat di setiap hari di dalam minggu ini,hitung,terlambat,per_hari,kuesioner
+kue_0069,Tlg carikan sp aja yg ga dateng di kelasku,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0070,kok kyknya bnyk yg telat ya... brp yang telat,hitung,terlambat,tidak_ada,kuesioner
+kue_0071,si ocep dateng ga ke kelasku td pgi,cek,hadir,tidak_ada,kuesioner
+kue_0072,bkinkan tingkat kehadiran msg msg kelas dalam bentuk persen,persentase,hadir,per_kelas,kuesioner
+kue_0073,msg msg mhsiswa berapa kali nggk dtg d kelas d sem ini,hitung,tidak_hadir,per_orang,kuesioner
+kue_0074,brp bnyk mahasiswa tlat dtg ke kelas d mgg ini,hitung,terlambat,tidak_ada,kuesioner
+kue_0075,Kelasku kok sepi ya,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0076,Minggu lalu kaykanya banyak yang nggak dateng brp ya,hitung,tidak_hadir,tidak_ada,kuesioner
+kue_0077,Omeng kyknya ga dateng ke kelasku. Carikan dong,cek,tidak_hadir,tidak_ada,kuesioner
+kue_0078,Berpa tingkat kehadiran kelas di dalam bentuk persen,persentase,hadir,tidak_ada,kuesioner
+kue_0079,Mahasiswa di kelaslku itu masing masing nggak hadir berapa kali,hitung,tidak_hadir,per_orang,kuesioner
+kue_0080,Mahasiswa yang telat di minggu ini berapaan ya,hitung,terlambat,tidak_ada,kuesioner
+kue_0081,Berapa banyak mahasiswa yang tidak hadir di dalam kelas hari ini,hitung,tidak_hadir,tidak_ada,kuesioner
+kue_0082,"Kaykanya banyak mahasiswa telat minggu lalu, berapa banyak ya",hitung,terlambat,tidak_ada,kuesioner
+kue_0083,Si Sisi kayaknya nggak dateng ya di kelasku tadi pagi,cek,tidak_hadir,tidak_ada,kuesioner
+kue_0084,"Uda akhir semester dan uda mulai sepi, sekarnag kehadiran ada di angka berapa ya",persentase,hadir,tidak_ada,kuesioner
+kue_0085,Berapa kali maisng masing mahasiswa tidak hadir di dalam kelasku di semester ini,hitung,tidak_hadir,per_orang,kuesioner
+kue_0086,Mahasiswa-mahasiswa itu di minggu ini pada telat di kelas apa aja ya,tampilkan,terlambat,per_kelas,kuesioner
+kue_0087,Siapa kmrn absen?,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0088,"Kmrn kelas sepi ya, ngaku",tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0089,Si A datang kah,cek,hadir,tidak_ada,kuesioner
+kue_0090,Bandingkan presensi antar kelas,persentase,hadir,per_kelas,kuesioner
+kue_0091,Ketidakhadiran per mahasiswa,hitung,tidak_hadir,per_orang,kuesioner
+kue_0092,Berapa mahasiswa terlambat minggu ini,hitung,terlambat,tidak_ada,kuesioner
+kue_0093,Eh kemaren itu kelas sepi banget siapa aja yang bolos,tampilkan,tidak_hadir,tidak_ada,kuesioner
+kue_0094,Minggu lalu ada siapa aja yang telat,tampilkan,terlambat,tidak_ada,kuesioner
+kue_0095,Tadi pagi si A masuk kelas ga,cek,hadir,tidak_ada,kuesioner
+kue_0096,Beritahu presentase kehadiran tiap kelas,persentase,hadir,per_kelas,kuesioner
+kue_0097,Tolong info ketidakhadiran tiap mahasiswa di kelas saya,hitung,tidak_hadir,per_orang,kuesioner
+kue_0098,Jumlah mahasiswa yang terlambat per hari di minggu ini,hitung,terlambat,per_hari,kuesioner

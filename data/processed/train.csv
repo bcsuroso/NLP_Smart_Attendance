@@ -1,0 +1,512 @@
+id,text,operasi,status,pengelompokan,sumber
+trn_0000,tampilin ketidakhadiran fisika urut tanggal,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0001,jumlah kehadiran kelas CV tiap hari minggu ini,hitung,hadir,per_hari,sintetis
+trn_0002,"berapa data absensi yang masuk senin sampe jumat, per hari",hitung,semua,per_hari,sintetis
+trn_0003,yg ga hadir di kelasku hari ini ada brp,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0004,Mohon pastikan apakah ada mahasiswa yang terlambat pada pertemuan Statistika tadi.,cek,terlambat,tidak_ada,sintetis
+trn_0005,daftar mhs alpa jarkom tiap harinya bulan ini,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0006,total kehadiran per mahasiswa basis data semester ini,hitung,hadir,per_orang,sintetis
+trn_0007,yg tlt di NLP kmrn ada brp,hitung,terlambat,tidak_ada,sintetis
+trn_0008,kapan deadline tugas besar,lainnya,na,na,sintetis
+trn_0009,hari apa yg paling banyak bolosnya minggu ini,hitung,tidak_hadir,per_hari,sintetis
+trn_0010,tampilin kehadiran (yg hadir aja) jarkom urut tanggal,tampilkan,hadir,per_hari,sintetis
+trn_0011,berapa kali andi hadir semester ini,hitung,hadir,tidak_ada,sintetis
+trn_0012,Saya ingin melihat siapa saja yang tidak hadir di kelas Basis Data pada setiap pertemuan minggu lalu,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0013,riwayat kehadiran budi per hari minggu ini,tampilkan,semua,per_hari,sintetis
+trn_0014,Mohon informasikan jumlah mahasiswa yang hadir pada pertemuan Statistika kemarin.,hitung,hadir,tidak_ada,sintetis
+trn_0015,fajar masuk kelas CV gak hari ini,cek,hadir,tidak_ada,sintetis
+trn_0016,urutkan mahasiswa berdasarkan persen keterlambatan di kelas EA,persentase,terlambat,per_orang,sintetis
+trn_0017,tolong hitung total ketidakhadiran per pertemuan di kelas CV,hitung,tidak_hadir,per_hari,sintetis
+trn_0018,persen datang terlambat masing masing mahasiswa kelasku,persentase,terlambat,per_orang,sintetis
+trn_0019,"saya dosen fisika, berapa jumlah yang tidak hadir minggu ini",hitung,tidak_hadir,tidak_ada,sintetis
+trn_0020,tolong tampilkan persentase hadir per mahasiswa di kelas NLP,persentase,hadir,per_orang,sintetis
+trn_0021,berapa mahasiswa yang tidak datang di kelas grafis tadi pagi?,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0022,yg bolos tadi siapa aja,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0023,riwayat telat kelas EA per pertemuan semester ini,tampilkan,terlambat,per_hari,sintetis
+trn_0024,data absensi per mhs basis data ada brp,hitung,semua,per_orang,sintetis
+trn_0025,rekap absensi jarkom per mahasiswa semester ini,tampilkan,semua,per_orang,sintetis
+trn_0026,data absen NLP td pagi semua dong,tampilkan,semua,tidak_ada,sintetis
+trn_0027,jumlah alpa kls jarkom tgl 2 des,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0028,tingkat keterlambatan per orang statistika,persentase,terlambat,per_orang,sintetis
+trn_0029,brp % yg ga dateng tadi,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0030,bandingin % kehadiran tiap kelas semester ini,persentase,hadir,per_kelas,sintetis
+trn_0031,Mohon pastikan apakah data kehadiran pertemuan Basis Data tadi sudah tersimpan.,cek,semua,tidak_ada,sintetis
+trn_0032,persentase kehadiran andi semester ini brp,persentase,hadir,tidak_ada,sintetis
+trn_0033,berapa yg ga masuk di tiap kelas tanggal 1 desember,hitung,tidak_hadir,per_kelas,sintetis
+trn_0034,jumlah mhs masuk per kelas kemarin,hitung,hadir,per_kelas,sintetis
+trn_0035,hapus data presensi andi kemarin,lainnya,na,na,sintetis
+trn_0036,yg masuk kelas CV kemarin siapa aja ya,tampilkan,hadir,tidak_ada,sintetis
+trn_0037,tolong urutkan per mahasiswa siapa saja yang hadir di kelas CV minggu lalu,tampilkan,hadir,per_orang,sintetis
+trn_0038,hitung persentase keterlambatan setiap kelas semester ini,persentase,terlambat,per_kelas,sintetis
+trn_0039,tolong hitung jumlah mahasiswa yang tidak hadir di kelas Kalkulus hari ini,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0040,persentase kesiangan andi di jarkom,persentase,terlambat,tidak_ada,sintetis
+trn_0041,per mahasiswa udh brp kali tercatat presensinya,hitung,semua,per_orang,sintetis
+trn_0042,saya ingin membandingkan tingkat kehadiran masing-masing kelas,persentase,hadir,per_kelas,sintetis
+trn_0043,"saya dosen fisika, siapa saja yang terlambat masuk kelas hari ini?",tampilkan,terlambat,tidak_ada,sintetis
+trn_0044,persentase hadir jarkom tiap harinya bulan ini,persentase,hadir,per_hari,sintetis
+trn_0045,rekap absensi fisika tgl 2 des,tampilkan,semua,tidak_ada,sintetis
+trn_0046,yg telat td pagi di masing2 kelas brp,hitung,terlambat,per_kelas,sintetis
+trn_0047,brp bnyk data kehadiran semua kelas minggu ini,hitung,semua,tidak_ada,sintetis
+trn_0048,presensi lengkap per mhs kalkulus minggu ini,tampilkan,semua,per_orang,sintetis
+trn_0049,siapa yg persen kehadirannya paling rendah di kelas fisika,persentase,hadir,per_orang,sintetis
+trn_0050,"persen absen senin sampe jumat, per hari",persentase,tidak_hadir,per_hari,sintetis
+trn_0051,rata2 kehadiran fisika semester ini dlm persen,persentase,hadir,tidak_ada,sintetis
+trn_0052,persentase keterlambatan kelas fisika per pertemuan,persentase,terlambat,per_hari,sintetis
+trn_0053,persentase alpa tiap kelas kemarin,persentase,tidak_hadir,per_kelas,sintetis
+trn_0054,berapa yg hadir di tiap kelas tanggal 3 desember,hitung,hadir,per_kelas,sintetis
+trn_0055,masing2 mhs udh telat brp kali di kalkulus,hitung,terlambat,per_orang,sintetis
+trn_0056,daftar hadir kalkulus bulan ini dikelompokkan per nama mhs,tampilkan,hadir,per_orang,sintetis
+trn_0057,cara pakai aplikasi ini gimana,lainnya,na,na,sintetis
+trn_0058,"saya dosen fisika, berapa yang terlambat minggu ini",hitung,terlambat,tidak_ada,sintetis
+trn_0059,apakah kevin tercatat terlambat hari ini,cek,terlambat,tidak_ada,sintetis
+trn_0060,Mohon buatkan rekap persentase ketidakhadiran untuk setiap mahasiswa di kelas Basis Data,persentase,tidak_hadir,per_orang,sintetis
+trn_0061,rekomendasi cara biar mahasiswa rajin masuk,lainnya,na,na,sintetis
+trn_0062,tingkat ketidakhadiran per orang statistika,persentase,tidak_hadir,per_orang,sintetis
+trn_0063,"tampilkan mahasiswa yang tidak hadir kemarin, dikelompokkan per kelas",tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0064,saya ingin tahu jumlah ketidakhadiran masing-masing kelas minggu ini,hitung,tidak_hadir,per_kelas,sintetis
+trn_0065,tandai budi hadir hari ini,lainnya,na,na,sintetis
+trn_0066,budi kemarin bolos ya?,cek,tidak_hadir,tidak_ada,sintetis
+trn_0067,jumlah catatan kehadiran harian basis data,hitung,semua,per_hari,sintetis
+trn_0068,tolong cek apakah dewi alpa di kelas NLP kemarin,cek,tidak_hadir,tidak_ada,sintetis
+trn_0069,"yg hadir di kalkulus minggu lalu siapa aja, dipisah per hari",tampilkan,hadir,per_hari,sintetis
+trn_0070,"yg tlt di kalkulus bulan ini siapa aja, urut per tanggal",tampilkan,terlambat,per_hari,sintetis
+trn_0071,hari apa yg persen telatnya paling gede,persentase,terlambat,per_hari,sintetis
+trn_0072,si citra ga masuk ya td,cek,tidak_hadir,tidak_ada,sintetis
+trn_0073,Mohon tampilkan daftar mahasiswa yang tidak hadir di setiap kelas yang saya ampu hari ini,tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0074,Mohon tampilkan catatan kehadiran (hanya yang hadir) per mahasiswa untuk kelas Statistika,tampilkan,hadir,per_orang,sintetis
+trn_0075,tampilin semua data presensi kelas CV hari ini,tampilkan,semua,tidak_ada,sintetis
+trn_0076,"siapa yg hadir hari senin sampai rabu, pisahin per hari",tampilkan,hadir,per_hari,sintetis
+trn_0077,Mohon pastikan apakah mahasiswa bernama Eko hadir pada pertemuan Statistika tadi.,cek,hadir,tidak_ada,sintetis
+trn_0078,siapa yg absen hari ini di basis data,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0079,% telat kls grafis bln ini,persentase,terlambat,tidak_ada,sintetis
+trn_0080,tampilkan mahasiswa yang hadir di kelas NLP setiap hari minggu ini,tampilkan,hadir,per_hari,sintetis
+trn_0081,berapa catatan kehadiran masing-masing mahasiswa grafis minggu ini,hitung,semua,per_orang,sintetis
+trn_0082,tolong hitung total ketidakhadiran per kelas bulan ini,hitung,tidak_hadir,per_kelas,sintetis
+trn_0083,Mohon tampilkan rekap kehadiran lengkap setiap mahasiswa di kelas Basis Data,tampilkan,semua,per_orang,sintetis
+trn_0084,Mohon tampilkan riwayat ketidakhadiran setiap mahasiswa di kelas Statistika,tampilkan,tidak_hadir,per_orang,sintetis
+trn_0085,Mohon tampilkan persentase kehadiran untuk setiap kelas yang saya ampu semester ini,persentase,hadir,per_kelas,sintetis
+trn_0086,riwayat presensi andi bulan ini,tampilkan,semua,tidak_ada,sintetis
+trn_0087,cek dong kevin bolos ato nggak,cek,tidak_hadir,tidak_ada,sintetis
+trn_0088,list mhs yg dtg di Basis Data tdi pagi,tampilkan,hadir,tidak_ada,sintetis
+trn_0089,"kayaknya gita telat ya, bener ga",cek,terlambat,tidak_ada,sintetis
+trn_0090,data presensi hari ini dikelompokkan per kelas,tampilkan,semua,per_kelas,sintetis
+trn_0091,total ketidakhadiran per pertemuan kelas fisika semester ini,hitung,tidak_hadir,per_hari,sintetis
+trn_0092,persen ga masuk masing masing mahasiswa kelasku,persentase,tidak_hadir,per_orang,sintetis
+trn_0093,tiap anak absen brp kali di kls grafis bln ini,hitung,tidak_hadir,per_orang,sintetis
+trn_0094,brp pertemuan yg tercatat buat tiap mhs,hitung,semua,per_orang,sintetis
+trn_0095,Saya ingin melihat siapa saja yang terlambat di kelas Basis Data pada setiap pertemuan bulan ini,tampilkan,terlambat,per_hari,sintetis
+trn_0096,yg dtg telat di grafis bulan ini per orang dong,tampilkan,terlambat,per_orang,sintetis
+trn_0097,kelas mana yg paling banyak hadirnya minggu ini,hitung,hadir,per_kelas,sintetis
+trn_0098,saya ingin lihat siapa saja yang absen di masing-masing kelas minggu lalu,tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0099,tampilkan seluruh catatan kehadiran kemarin per kelas,tampilkan,semua,per_kelas,sintetis
+trn_0100,fajar kesiangan ga di kelas basis data hari ini,cek,terlambat,tidak_ada,sintetis
+trn_0101,apakah Andi terlambat di kelas Kalkulus hari ini?,cek,terlambat,tidak_ada,sintetis
+trn_0102,saya ingin tahu jumlah data kehadiran masing-masing kelas minggu lalu,hitung,semua,per_kelas,sintetis
+trn_0103,total presensi per kelas kemarin,hitung,semua,per_kelas,sintetis
+trn_0104,saya ingin lihat siapa yang hadir di setiap kelas minggu lalu,tampilkan,hadir,per_kelas,sintetis
+trn_0105,hitung total catatan presensi untuk setiap kelas minggu ini,hitung,semua,per_kelas,sintetis
+trn_0106,data absen CV td udh masuk blm,cek,semua,tidak_ada,sintetis
+trn_0107,Mohon tampilkan nama-nama mahasiswa yang hadir pada pertemuan Statistika kemarin.,tampilkan,hadir,tidak_ada,sintetis
+trn_0108,"minggu ini yg telat di kelas mana aja, sebutin orangnya",tampilkan,terlambat,per_kelas,sintetis
+trn_0109,Mohon informasikan persentase mahasiswa yang alpa pada pertemuan Basis Data hari ini.,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0110,% telat harian statistika,persentase,terlambat,per_hari,sintetis
+trn_0111,Saya ingin tahu persentase ketidakhadiran pada setiap pertemuan kelas Basis Data semester ini,persentase,tidak_hadir,per_hari,sintetis
+trn_0112,brp persen telatnya tiap mhs di kalkulus,persentase,terlambat,per_orang,sintetis
+trn_0113,mahasiswa yang dapat beasiswa siapa saja,lainnya,na,na,sintetis
+trn_0114,siapa yg persen telatnya paling tinggi di fisika,persentase,terlambat,per_orang,sintetis
+trn_0115,"tampilkan riwayat terlambat bulan ini, urutkan per nama mahasiswa",tampilkan,terlambat,per_orang,sintetis
+trn_0116,jumlah presensi yg masuk tgl 2 des,hitung,semua,tidak_ada,sintetis
+trn_0117,kelas mana yg persen bolosnya paling tinggi,persentase,tidak_hadir,per_kelas,sintetis
+trn_0118,lina terlambat di kls EA tgl 2 des?,cek,terlambat,tidak_ada,sintetis
+trn_0119,kirim notifikasi ke kelas NLP,lainnya,na,na,sintetis
+trn_0120,jumlah hadir per tanggal kls fisika,hitung,hadir,per_hari,sintetis
+trn_0121,% kehadiran harian basis data,persentase,hadir,per_hari,sintetis
+trn_0122,telat hari ini per mata kuliah siapa aja,tampilkan,terlambat,per_kelas,sintetis
+trn_0123,Mohon buatkan rekap jumlah kehadiran untuk setiap mahasiswa di kelas Grafis,hitung,hadir,per_orang,sintetis
+trn_0124,tiap anak telat brp kali di kls grafis bln ini,hitung,terlambat,per_orang,sintetis
+trn_0125,hitungin kehadiran masing masing mahasiswa di kelas kalkulus,hitung,hadir,per_orang,sintetis
+trn_0126,hitung persentase keterlambatan kelas NLP setiap pertemuan bulan ini,persentase,terlambat,per_hari,sintetis
+trn_0127,tolong hitung berapa kali masing-masing mahasiswa datang ke kelas Statistika,hitung,hadir,per_orang,sintetis
+trn_0128,brp persen yg gk masuk di kelas Kalkulus bulan ini,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0129,ada berapa baris presensi kelas CV minggu ini,hitung,semua,tidak_ada,sintetis
+trn_0130,ubah status citra jadi izin,lainnya,na,na,sintetis
+trn_0131,"saya dosen fisika, berapa total data presensi kelas saya bulan ini",hitung,semua,tidak_ada,sintetis
+trn_0132,saya ingin lihat siapa saja yang telat di masing-masing kelas minggu lalu,tampilkan,terlambat,per_kelas,sintetis
+trn_0133,hitungin jumlah data presensi tiap mahasiswa kelas fisika,hitung,semua,per_orang,sintetis
+trn_0134,urutin kelas berdasarkan persen telat,persentase,terlambat,per_kelas,sintetis
+trn_0135,yg absen di kls grafis minggu ini per orang dong,tampilkan,tidak_hadir,per_orang,sintetis
+trn_0136,Saya ingin tahu jumlah data presensi pada setiap pertemuan kelas Statistika semester ini,hitung,semua,per_hari,sintetis
+trn_0137,masing2 mhs udh hadir brp kali di kalkulus,hitung,hadir,per_orang,sintetis
+trn_0138,hitung jumlah catatan presensi kelas NLP setiap hari minggu lalu,hitung,semua,per_hari,sintetis
+trn_0139,riwayat bolos kelas EA per pertemuan semester ini,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0140,tolong hitung berapa kali masing-masing mahasiswa alpa di kelas Statistika semester ini,hitung,tidak_hadir,per_orang,sintetis
+trn_0141,hitung berapa mahasiswa yang terlambat di setiap kelas kemarin,hitung,terlambat,per_kelas,sintetis
+trn_0142,siapa yang nilainya paling tinggi di kelas kalkulus,lainnya,na,na,sintetis
+trn_0143,Saya ingin tahu jumlah mahasiswa yang hadir pada setiap pertemuan kelas Grafis bulan ini,hitung,hadir,per_hari,sintetis
+trn_0144,siapa yg dateng ke kelasku minggu lalu,tampilkan,hadir,tidak_ada,sintetis
+trn_0145,hitungin kesiangan masing masing mhs semester ini,hitung,terlambat,per_orang,sintetis
+trn_0146,"list kehadiran mhs fisika per orang, cuma yg hadir",tampilkan,hadir,per_orang,sintetis
+trn_0147,yg ga dtg td pagi di masing2 kelas brp,hitung,tidak_hadir,per_kelas,sintetis
+trn_0148,tolong tampilkan seluruh catatan kehadiran kelas Kalkulus kemarin,tampilkan,semua,tidak_ada,sintetis
+trn_0149,"yg dtg kemarin di semua kelas, urut per kelas",tampilkan,hadir,per_kelas,sintetis
+trn_0150,Saya mau lihat siapa saja yang hadir di kelas grafis pada tiap pertemuan minggu lalu,tampilkan,hadir,per_hari,sintetis
+trn_0151,tampilin yg hadir semester ini per mahasiswa,tampilkan,hadir,per_orang,sintetis
+trn_0152,"berapa yang masuk senin sampe jumat, per hari",hitung,hadir,per_hari,sintetis
+trn_0153,"siapa yg ga masuk senin sampe jumat kemarin, pisahin per hari",tampilkan,tidak_hadir,per_hari,sintetis
+trn_0154,hitungin yg telat per kelas bln ini,hitung,terlambat,per_kelas,sintetis
+trn_0155,yg dtg td pagi di masing2 kelas brp,hitung,hadir,per_kelas,sintetis
+trn_0156,daftar mhs yg tidak datang minggu lalu di kelas fisika,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0157,"persen kesiangan senin sampe jumat, per hari",persentase,terlambat,per_hari,sintetis
+trn_0158,"siapa yg telat senin sampe rabu, pisahin per hari",tampilkan,terlambat,per_hari,sintetis
+trn_0159,tolong tampilkan seluruh catatan kehadiran kelas CV per pertemuan semester ini,tampilkan,semua,per_hari,sintetis
+trn_0160,brp catatan kehadiran tiap kelas semester ini,hitung,semua,per_kelas,sintetis
+trn_0161,per hari dong persen yg telat di kelasku,persentase,terlambat,per_hari,sintetis
+trn_0162,kelompokkan per kelas mahasiswa yg hadir tanggal 3 desember,tampilkan,hadir,per_kelas,sintetis
+trn_0163,si citra dtg ga td pgi,cek,hadir,tidak_ada,sintetis
+trn_0164,tampilkan mahasiswa yang tidak hadir di kelas CV untuk setiap hari minggu ini,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0165,% hadir per kelas kemarin,persentase,hadir,per_kelas,sintetis
+trn_0166,persentase ketidakhadiran kelas fisika per pertemuan,persentase,tidak_hadir,per_hari,sintetis
+trn_0167,per hari dong jumlah yg absen di kelasku minggu ini,hitung,tidak_hadir,per_hari,sintetis
+trn_0168,"saya dosen basis data, apakah hana datang ke kelas saya pagi ini?",cek,hadir,tidak_ada,sintetis
+trn_0169,tolong hitung total keterlambatan per kelas minggu ini,hitung,terlambat,per_kelas,sintetis
+trn_0170,frekuensi ketidakhadiran tiap mahasiswa di jarkom,hitung,tidak_hadir,per_orang,sintetis
+trn_0171,tolong tampilkan daftar alpa per hari minggu ini,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0172,hitung persentase ketidakhadiran setiap mahasiswa di kelas CV,persentase,tidak_hadir,per_orang,sintetis
+trn_0173,total ketidakhadiran basis data bulan ini,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0174,list yg dtg telat tiap hari di kls statistika minggu ini,tampilkan,terlambat,per_hari,sintetis
+trn_0175,yg masuk kelas fisika per hari minggu ini sp aja,tampilkan,hadir,per_hari,sintetis
+trn_0176,"saya dosen grafis, tolong tampilkan data presensi kelas saya hari ini",tampilkan,semua,tidak_ada,sintetis
+trn_0177,tolong tampilkan persentase alpa per mahasiswa kelas NLP bulan ini,persentase,tidak_hadir,per_orang,sintetis
+trn_0178,kamu bisa apa aja,lainnya,na,na,sintetis
+trn_0179,tampilin yg tlat di kelas2ku bln ini per kelas,tampilkan,terlambat,per_kelas,sintetis
+trn_0180,"tampilkan seluruh data presensi bulan ini, urutkan per nama mahasiswa",tampilkan,semua,per_orang,sintetis
+trn_0181,yg kesiangan per hari di kelas grafis minggu lalu sp aja,tampilkan,terlambat,per_hari,sintetis
+trn_0182,jumlah alpa per tanggal kls grafis,hitung,tidak_hadir,per_hari,sintetis
+trn_0183,berapa jumlah mahasiswa yang terdaftar di kelas CV,lainnya,na,na,sintetis
+trn_0184,siapa yang bolos di kelas pagi tadi,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0185,tolong urutkan per mahasiswa catatan alpa di kelas CV bulan ini,tampilkan,tidak_hadir,per_orang,sintetis
+trn_0186,sistem udah nyatet presensi kelasku belum,cek,semua,tidak_ada,sintetis
+trn_0187,hadir hari ini totalnya brp,hitung,hadir,tidak_ada,sintetis
+trn_0188,"lihat data kehadiran tiap mhs EA bulan ini, semua status",tampilkan,semua,per_orang,sintetis
+trn_0189,bikinin grafik kehadiran per minggu,lainnya,na,na,sintetis
+trn_0190,urutkan mahasiswa berdasarkan persen ketidakhadiran di kelas EA,persentase,tidak_hadir,per_orang,sintetis
+trn_0191,tingkat kehadiran per pertemuan kls fisika dlm persen,persentase,hadir,per_hari,sintetis
+trn_0192,Mohon tampilkan daftar mahasiswa yang terlambat pada pertemuan Statistika kemarin.,tampilkan,terlambat,tidak_ada,sintetis
+trn_0193,jumlah mhs bolos per kelas kemarin,hitung,tidak_hadir,per_kelas,sintetis
+trn_0194,jumlah presensi per mata kuliah tanggal 3 desember,hitung,semua,per_kelas,sintetis
+trn_0195,apakah sistem mencatat maya hadir di kelas jarkom,cek,hadir,tidak_ada,sintetis
+trn_0196,ruang kelas CV pindah ke mana,lainnya,na,na,sintetis
+trn_0197,jumlah mhs tidak hadir harian jarkom minggu lalu,hitung,tidak_hadir,per_hari,sintetis
+trn_0198,tingkat bolos kelasku dlm persen,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0199,persentase telat jarkom tiap harinya bulan ini,persentase,terlambat,per_hari,sintetis
+trn_0200,semua catatan presensi td pagi per kelas,tampilkan,semua,per_kelas,sintetis
+trn_0201,"tampilin yg masuk kelas2 ku hari ini, dipisah per kelas",tampilkan,hadir,per_kelas,sintetis
+trn_0202,riwayat presensi semua mhs statistika per nama,tampilkan,semua,per_orang,sintetis
+trn_0203,tolong tampilkan mahasiswa yang tidak hadir di kelas Kalkulus hari ini,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0204,persentase kehadiran kelas EA per pertemuan,persentase,hadir,per_hari,sintetis
+trn_0205,data absensi hari ini per mata kuliah,tampilkan,semua,per_kelas,sintetis
+trn_0206,persentase telat tiap kelas kemarin,persentase,terlambat,per_kelas,sintetis
+trn_0207,berapa mahasiswa yang telat masuk kelas grafis tadi pagi?,hitung,terlambat,tidak_ada,sintetis
+trn_0208,yg ga dtg tiap hari minggu ini di statistika brp,hitung,tidak_hadir,per_hari,sintetis
+trn_0209,Mohon tampilkan daftar keterlambatan untuk setiap mahasiswa di kelas Statistika semester ini,tampilkan,terlambat,per_orang,sintetis
+trn_0210,per hari dong persen yg ga masuk di kelasku,persentase,tidak_hadir,per_hari,sintetis
+trn_0211,% alpa kls grafis bln ini,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0212,"kehadiran tiap mhs di kelas grafis minggu ini, yg hadir aja, urut nama",tampilkan,hadir,per_orang,sintetis
+trn_0213,hitung persentase ketidakhadiran kelas NLP semester ini,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0214,tolong hitung total rekaman kehadiran per mahasiswa di kelas NLP,hitung,semua,per_orang,sintetis
+trn_0215,presensi kelas grafis minggu ini udh ada?,cek,semua,tidak_ada,sintetis
+trn_0216,hitung jumlah kehadiran setiap mahasiswa di kelas CV bulan ini,hitung,hadir,per_orang,sintetis
+trn_0217,tingkat keterlambatan statistika kemarin dalam persen,persentase,terlambat,tidak_ada,sintetis
+trn_0218,kenapa kelas saya sepi,lainnya,na,na,sintetis
+trn_0219,brp persen bolosnya masing2 mhs di kalkulus,persentase,tidak_hadir,per_orang,sintetis
+trn_0220,"Mohon tampilkan daftar hadir seluruh kelas yang saya ajar hari ini, dipisah per kelas",tampilkan,hadir,per_kelas,sintetis
+trn_0221,catatan alpa per orang di kelas basis data bulan ini,tampilkan,tidak_hadir,per_orang,sintetis
+trn_0222,total telat per mahasiswa NLP,hitung,terlambat,per_orang,sintetis
+trn_0223,ada brp yg gk masuk tadi,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0224,brp persen kehadiran masing2 mhs di kalkulus,persentase,hadir,per_orang,sintetis
+trn_0225,nilai UTS budi berapa,lainnya,na,na,sintetis
+trn_0226,presensi kemarin di semua kelas kelompokin per kelas,tampilkan,semua,per_kelas,sintetis
+trn_0227,"presensi kelas basis data hari ini gimana, tampilin semua",tampilkan,semua,tidak_ada,sintetis
+trn_0228,jumlah terlambat per orang di kelas fisika minggu ini,hitung,terlambat,per_orang,sintetis
+trn_0229,daftar keterlambatan per pertemuan di kelas CV minggu lalu,tampilkan,terlambat,per_hari,sintetis
+trn_0230,list yg ga dtg tiap pertemuan statistika bulan ini,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0231,urutkan mahasiswa berdasarkan persen kehadiran di kelas EA,persentase,hadir,per_orang,sintetis
+trn_0232,yg kesiangan hari ini di kelas CV ada berapa,hitung,terlambat,tidak_ada,sintetis
+trn_0233,"Mohon tampilkan rekap presensi seluruh kelas yang saya ampu hari ini, dipisah per kelas",tampilkan,semua,per_kelas,sintetis
+trn_0234,"yg bolos di kalkulus bulan ini siapa aja, urut per tanggal",tampilkan,tidak_hadir,per_hari,sintetis
+trn_0235,masing2 mhs ga masuk brp kali di kalkulus,hitung,tidak_hadir,per_orang,sintetis
+trn_0236,bener ga sih gita udah absen masuk tadi,cek,hadir,tidak_ada,sintetis
+trn_0237,list yg terlambat kelas EA tadi,tampilkan,terlambat,tidak_ada,sintetis
+trn_0238,list yg dtg tiap hari minggu ini di kls statistika,tampilkan,hadir,per_hari,sintetis
+trn_0239,alamat rumah budi di mana,lainnya,na,na,sintetis
+trn_0240,hitung persentase kehadiran setiap kelas bulan ini,persentase,hadir,per_kelas,sintetis
+trn_0241,tolong hitung persentase kehadiran kelas Kalkulus bulan ini,persentase,hadir,tidak_ada,sintetis
+trn_0242,total telat per mata kuliah semester ini,hitung,terlambat,per_kelas,sintetis
+trn_0243,cek dong rekap jarkom kemarin udah masuk sistem belum,cek,semua,tidak_ada,sintetis
+trn_0244,andi tadi masuk ga?,cek,hadir,tidak_ada,sintetis
+trn_0245,tolong kirim email ke mahasiswa yang bolos,lainnya,na,na,sintetis
+trn_0246,catatan presensi kelas EA per pertemuan,tampilkan,semua,per_hari,sintetis
+trn_0247,kehadiran per kelas dlm persen dong,persentase,hadir,per_kelas,sintetis
+trn_0248,"tampilkan mahasiswa yang hadir kemarin, dikelompokkan per kelas",tampilkan,hadir,per_kelas,sintetis
+trn_0249,saya mau lihat daftar ketidakhadiran per mahasiswa untuk kelas fisika,tampilkan,tidak_hadir,per_orang,sintetis
+trn_0250,tolong hitung jumlah rekaman kehadiran per kelas semester ini,hitung,semua,per_kelas,sintetis
+trn_0251,Mohon pastikan apakah mahasiswa bernama Eko tidak hadir pada pertemuan Statistika tadi.,cek,tidak_hadir,tidak_ada,sintetis
+trn_0252,semua data kehadiran kelas EA minggu lalu,tampilkan,semua,tidak_ada,sintetis
+trn_0253,andi udh tercatat presensi brp kali semester ini,hitung,semua,tidak_ada,sintetis
+trn_0254,list alpa kelas EA hari ini,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0255,tolong hitung jumlah data presensi kelas Kalkulus bulan ini,hitung,semua,tidak_ada,sintetis
+trn_0256,saya ingin tahu jumlah keterlambatan masing-masing kelas bulan ini,hitung,terlambat,per_kelas,sintetis
+trn_0257,brp yg alpa per hari minggu lalu,hitung,tidak_hadir,per_hari,sintetis
+trn_0258,brp persen yg bolos tiap hari di kalkulus minggu ini,persentase,tidak_hadir,per_hari,sintetis
+trn_0259,total rekaman kehadiran kelas grafis minggu lalu,hitung,semua,tidak_ada,sintetis
+trn_0260,catatan presensi per orang kelas grafis bln ini,tampilkan,semua,per_orang,sintetis
+trn_0261,saya ingin tahu jumlah kehadiran masing-masing kelas minggu lalu,hitung,hadir,per_kelas,sintetis
+trn_0262,hitungin kehadiran per kelas bln ini,hitung,hadir,per_kelas,sintetis
+trn_0263,total masuk per mhs bulan ini,hitung,hadir,per_orang,sintetis
+trn_0264,upload foto kelas,lainnya,na,na,sintetis
+trn_0265,saya mau rekap presensi per mahasiswa untuk kelasku,tampilkan,semua,per_orang,sintetis
+trn_0266,tolong hitung berapa kali masing-masing mahasiswa terlambat di kelas Statistika semester ini,hitung,terlambat,per_orang,sintetis
+trn_0267,cuaca hari ini gimana,lainnya,na,na,sintetis
+trn_0268,password saya lupa,lainnya,na,na,sintetis
+trn_0269,fajar bolos kelas CV gak hari ini,cek,tidak_hadir,tidak_ada,sintetis
+trn_0270,jumlah data presensi masing2 kelas bulan ini,hitung,semua,per_kelas,sintetis
+trn_0271,saya ingin membandingkan persen mahasiswa tidak hadir di masing-masing kelas,persentase,tidak_hadir,per_kelas,sintetis
+trn_0272,hitung persentase keterlambatan setiap mahasiswa di kelas CV,persentase,terlambat,per_orang,sintetis
+trn_0273,pinjam proyektor dong,lainnya,na,na,sintetis
+trn_0274,total kehadiran kelas grafis minggu ini berapa,hitung,hadir,tidak_ada,sintetis
+trn_0275,siapa yg telat tadi pagi di kelas Kalkulus,tampilkan,terlambat,tidak_ada,sintetis
+trn_0276,"siapa aj yg ga hadir di NLP minggu lalu, urut per mhs",tampilkan,tidak_hadir,per_orang,sintetis
+trn_0277,% hadir basis data bln ini,persentase,hadir,tidak_ada,sintetis
+trn_0278,presensi yg masuk tiap hari minggu ini brp,hitung,semua,per_hari,sintetis
+trn_0279,"sudah akhir semester, kehadiran kelasku sekarang berapa persen",persentase,hadir,tidak_ada,sintetis
+trn_0280,per hari dong persen kehadiran kelasku,persentase,hadir,per_hari,sintetis
+trn_0281,apakah maya tercatat tidak hadir di kelas jarkom,cek,tidak_hadir,tidak_ada,sintetis
+trn_0282,Saya ingin tahu jumlah mahasiswa yang tidak hadir pada setiap pertemuan kelas Basis Data bulan ini,hitung,tidak_hadir,per_hari,sintetis
+trn_0283,tingkat ketidakhadiran statistika kemarin dalam persen,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0284,yg tlt kmrn siapa aja,tampilkan,terlambat,tidak_ada,sintetis
+trn_0285,tolong buatkan transkrip nilai,lainnya,na,na,sintetis
+trn_0286,persentase alpa jarkom tiap harinya bulan ini,persentase,tidak_hadir,per_hari,sintetis
+trn_0287,persentase kehadiran per mhs jarkom semester ini,persentase,hadir,per_orang,sintetis
+trn_0288,per hari dong yg hadir di kelasku minggu ini,tampilkan,hadir,per_hari,sintetis
+trn_0289,tingkat ketidakhadiran per pertemuan kls grafis dlm persen,persentase,tidak_hadir,per_hari,sintetis
+trn_0290,"siapa aja yg alpa hari ini, pisahin per kelas",tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0291,tingkat kehadiran per orang kelas statistika bulan ini,persentase,hadir,per_orang,sintetis
+trn_0292,yg gk hadir di NLP minggu lalu siapa aja tiap harinya,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0293,siapa aja yg gk masuk kelas CV kemarin,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0294,hitungin yg tdk hadir per kelas bln ini,hitung,tidak_hadir,per_kelas,sintetis
+trn_0295,rio telat ga di fisika kemarin,cek,terlambat,tidak_ada,sintetis
+trn_0296,tolong tunjukkan keterlambatan bulan ini per kelas,tampilkan,terlambat,per_kelas,sintetis
+trn_0297,Mohon tampilkan persentase ketidakhadiran untuk setiap kelas yang saya ajar,persentase,tidak_hadir,per_kelas,sintetis
+trn_0298,daftar yg hadir hari ini dipisah per kelas,tampilkan,hadir,per_kelas,sintetis
+trn_0299,brp persen yg hadir di NLP hari ini,persentase,hadir,tidak_ada,sintetis
+trn_0300,Mohon tampilkan jumlah mahasiswa terlambat untuk setiap kelas yang saya ajar minggu lalu,hitung,terlambat,per_kelas,sintetis
+trn_0301,buka kamera kelas grafis,lainnya,na,na,sintetis
+trn_0302,tampilin yg terlambat semester ini per mahasiswa,tampilkan,terlambat,per_orang,sintetis
+trn_0303,export data presensi ke excel,lainnya,na,na,sintetis
+trn_0304,yg dtg tiap hari minggu ini di basis data brp,hitung,hadir,per_hari,sintetis
+trn_0305,tolong hitung jumlah mahasiswa yang terlambat di kelas Kalkulus hari ini,hitung,terlambat,tidak_ada,sintetis
+trn_0306,data absen kalkulus per tanggal ada brp,hitung,semua,per_hari,sintetis
+trn_0307,Saya ingin melihat rekap presensi kelas Basis Data pada setiap pertemuan bulan ini,tampilkan,semua,per_hari,sintetis
+trn_0308,list alpa per kelas bulan ini,tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0309,daftar yg ga masuk td pagi di tiap kelas,tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0310,siapa aj yg kesiangan di basis data hari ini,tampilkan,terlambat,tidak_ada,sintetis
+trn_0311,brp kali tiap mahasiswa datang ke kelasku semester ini,hitung,hadir,per_orang,sintetis
+trn_0312,tolong bandingkan tingkat ketidakhadiran antar kelas dalam persen,persentase,tidak_hadir,per_kelas,sintetis
+trn_0313,Mohon buatkan rekap jumlah catatan presensi untuk setiap mahasiswa di kelas Statistika,hitung,semua,per_orang,sintetis
+trn_0314,si citra telat ga td,cek,terlambat,tidak_ada,sintetis
+trn_0315,hitung jumlah keterlambatan setiap mahasiswa di kelas CV bulan ini,hitung,terlambat,per_orang,sintetis
+trn_0316,persen keterlambatan tiap kelas bulan ini,persentase,terlambat,per_kelas,sintetis
+trn_0317,"yg dateng telat hari ini siapa aja, per kelas ya",tampilkan,terlambat,per_kelas,sintetis
+trn_0318,Mohon tampilkan daftar mahasiswa terlambat di setiap kelas yang saya ajar hari ini,tampilkan,terlambat,per_kelas,sintetis
+trn_0319,tampilin semua presensi fisika minggu lalu urut nama,tampilkan,semua,per_orang,sintetis
+trn_0320,jumlah yg absen tiap kelas minggu ini,hitung,tidak_hadir,per_kelas,sintetis
+trn_0321,brp persen telat masing2 matkul minggu ini,persentase,terlambat,per_kelas,sintetis
+trn_0322,per hari dong data presensi kelasku minggu ini,tampilkan,semua,per_hari,sintetis
+trn_0323,ketidakhadiran per kelas dlm persen dong,persentase,tidak_hadir,per_kelas,sintetis
+trn_0324,halo,lainnya,na,na,sintetis
+trn_0325,Mohon tampilkan jumlah mahasiswa hadir untuk setiap kelas yang saya ajar hari ini,hitung,hadir,per_kelas,sintetis
+trn_0326,"siapa yg paling sering bolos di kelas EA, hitung per orang",hitung,tidak_hadir,per_orang,sintetis
+trn_0327,hitung berapa mahasiswa yang hadir di setiap kelas kemarin,hitung,hadir,per_kelas,sintetis
+trn_0328,"si kevin katanya dateng, beneran tercatat?",cek,hadir,tidak_ada,sintetis
+trn_0329,saring mahasiswa yang telat minggu ini,tampilkan,terlambat,tidak_ada,sintetis
+trn_0330,lina hadir ga di kls fisika tgl 2 des,cek,hadir,tidak_ada,sintetis
+trn_0331,per hari dong jumlah yg hadir di kelasku minggu ini,hitung,hadir,per_hari,sintetis
+trn_0332,"saya dosen jarkom, berapa jumlah yang hadir hari ini",hitung,hadir,tidak_ada,sintetis
+trn_0333,yg absen per hari di kelas grafis minggu ini sp aja,tampilkan,tidak_hadir,per_hari,sintetis
+trn_0334,hitungin data absen per kelas bln ini,hitung,semua,per_kelas,sintetis
+trn_0335,lihat CCTV ruang 402,lainnya,na,na,sintetis
+trn_0336,tolong tampilkan persentase hadir per tanggal kelas Statistika,persentase,hadir,per_hari,sintetis
+trn_0337,% bolos tiap anak kls grafis,persentase,tidak_hadir,per_orang,sintetis
+trn_0338,data kehadiran kelas EA udh lengkap blm,cek,semua,tidak_ada,sintetis
+trn_0339,hitung persentase kehadiran setiap mahasiswa semester ini,persentase,hadir,per_orang,sintetis
+trn_0340,persen masuk masing masing mahasiswa kelasku,persentase,hadir,per_orang,sintetis
+trn_0341,tolong hitung total rekaman kehadiran per pertemuan kelas CV bulan ini,hitung,semua,per_hari,sintetis
+trn_0342,tampilkan data presensi kelas NLP untuk setiap hari minggu ini,tampilkan,semua,per_hari,sintetis
+trn_0343,ga hadir hari ini per mata kuliah siapa aja,tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0344,tolong tampilkan mahasiswa yang datang terlambat di kelas NLP hari ini,tampilkan,terlambat,tidak_ada,sintetis
+trn_0345,"yg ga masuk minggu ini siapa aja, kelompokin per orang",tampilkan,tidak_hadir,per_orang,sintetis
+trn_0346,"siapa aja yg masuk kelas CV minggu ini, per hari",tampilkan,hadir,per_hari,sintetis
+trn_0347,persentase hadir tiap kelas tanggal 2 desember,persentase,hadir,per_kelas,sintetis
+trn_0348,"berapa yang ga masuk senin sampe jumat, per hari",hitung,tidak_hadir,per_hari,sintetis
+trn_0349,"saya dosen grafis, berapa persen tingkat kehadiran kelas saya",persentase,hadir,tidak_ada,sintetis
+trn_0350,% terlambat per hari minggu lalu,persentase,terlambat,per_hari,sintetis
+trn_0351,tolong cek apakah sistem sudah merekam presensi kelas Statistika hari ini,cek,semua,tidak_ada,sintetis
+trn_0352,riwayat absen citra tiap pertemuan semester ini,tampilkan,semua,per_hari,sintetis
+trn_0353,hitung jumlah ketidakhadiran setiap mahasiswa di kelas CV bulan ini,hitung,tidak_hadir,per_orang,sintetis
+trn_0354,jadwal kelas NLP besok jam berapa,lainnya,na,na,sintetis
+trn_0355,siapa aj yg udh masuk di kelas grafis,tampilkan,hadir,tidak_ada,sintetis
+trn_0356,jumlah rekaman per mhs kelas jarkom bln ini,hitung,semua,per_orang,sintetis
+trn_0357,tampilin presensi kelas2ku minggu ini per kelas,tampilkan,semua,per_kelas,sintetis
+trn_0358,yg dateng telat ke kelasku minggu lalu brp orang,hitung,terlambat,tidak_ada,sintetis
+trn_0359,siapa dosen pengampu kelas statistika,lainnya,na,na,sintetis
+trn_0360,"tampilkan daftar ketidakhadiran semester ini, urutkan per nama mahasiswa",tampilkan,tidak_hadir,per_orang,sintetis
+trn_0361,per hari dong yg terlambat di kelasku minggu ini,tampilkan,terlambat,per_hari,sintetis
+trn_0362,yg tlt minggu ini sp aja pisahin per matkul,tampilkan,terlambat,per_kelas,sintetis
+trn_0363,ada yg telat ga di kelas CV tadi pagi,cek,terlambat,tidak_ada,sintetis
+trn_0364,hadir hari ini per mata kuliah siapa aja,tampilkan,hadir,per_kelas,sintetis
+trn_0365,minggu lalu yg masuk brp org,hitung,hadir,tidak_ada,sintetis
+trn_0366,persentase ketidakhadiran kelas EA minggu lalu,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0367,apakah presensi kelas Kalkulus kemarin sudah tercatat?,cek,semua,tidak_ada,sintetis
+trn_0368,rekap absen kalkulus bulan ini urut per tanggal,tampilkan,semua,per_hari,sintetis
+trn_0369,catatan kehadiran si citra minggu ini,tampilkan,semua,tidak_ada,sintetis
+trn_0370,tolong hitung total kehadiran per pertemuan di kelas Statistika,hitung,hadir,per_hari,sintetis
+trn_0371,urutin kelas berdasarkan persen bolos,persentase,tidak_hadir,per_kelas,sintetis
+trn_0372,yg hadir di kelas pagi tadi sp aja,tampilkan,hadir,tidak_ada,sintetis
+trn_0373,hitung persentase kehadiran kelas CV setiap pertemuan bulan ini,persentase,hadir,per_hari,sintetis
+trn_0374,cek yg nggak hadir di kelas grafis td pgi,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0375,% ketidakhadiran per hari minggu lalu,persentase,tidak_hadir,per_hari,sintetis
+trn_0376,persentase alpa per mhs jarkom semester ini,persentase,tidak_hadir,per_orang,sintetis
+trn_0377,berapa sks kelas basis data,lainnya,na,na,sintetis
+trn_0378,tingkat kehadiran kelas CV minggu ini dalam persen,persentase,hadir,tidak_ada,sintetis
+trn_0379,"tampilkan daftar mahasiswa yang hadir bulan ini, urutkan berdasarkan nama",tampilkan,hadir,per_orang,sintetis
+trn_0380,test,lainnya,na,na,sintetis
+trn_0381,brp org yg masuk kalkulus per hari bulan ini,hitung,hadir,per_hari,sintetis
+trn_0382,apakah ada data presensi tanggal 2 desember,cek,semua,tidak_ada,sintetis
+trn_0383,jumlah data absensi basis data hari ini brp,hitung,semua,tidak_ada,sintetis
+trn_0384,Saya ingin tahu persentase keterlambatan pada setiap pertemuan kelas Basis Data semester ini,persentase,terlambat,per_hari,sintetis
+trn_0385,kelas mana yg paling banyak bolosnya semester ini,hitung,tidak_hadir,per_kelas,sintetis
+trn_0386,terima kasih ya,lainnya,na,na,sintetis
+trn_0387,persentase keterlambatan kelas EA minggu lalu,persentase,terlambat,tidak_ada,sintetis
+trn_0388,frekuensi telat tiap mhs di jarkom,hitung,terlambat,per_orang,sintetis
+trn_0389,"kok kayaknya banyak yg telat, totalnya brp hari ini",hitung,terlambat,tidak_ada,sintetis
+trn_0390,Mohon buatkan rekap jumlah ketidakhadiran untuk setiap mahasiswa di kelas Basis Data,hitung,tidak_hadir,per_orang,sintetis
+trn_0391,brp banyak data presensi masuk per hari minggu ini,hitung,semua,per_hari,sintetis
+trn_0392,catatan telat per orang kelas basis data bln ini,tampilkan,terlambat,per_orang,sintetis
+trn_0393,total keterlambatan basis data bulan ini,hitung,terlambat,tidak_ada,sintetis
+trn_0394,brp pertemuan yg udh tercatat di NLP semester ini,hitung,semua,tidak_ada,sintetis
+trn_0395,ada berapa mahasiswa yang datang di kelas fisika tadi?,hitung,hadir,tidak_ada,sintetis
+trn_0396,tolong tampilkan persentase alpa per tanggal kelas CV,persentase,tidak_hadir,per_hari,sintetis
+trn_0397,ganti nama kelas jadi Kalkulus 2,lainnya,na,na,sintetis
+trn_0398,siapa aja yg hadir di kelas NLP tadi,tampilkan,hadir,tidak_ada,sintetis
+trn_0399,"tampilin data mhs yg tdk hadir, urutin nama, semester ini",tampilkan,tidak_hadir,per_orang,sintetis
+trn_0400,tolong hitung jumlah mahasiswa yang hadir di kelas Kalkulus hari ini,hitung,hadir,tidak_ada,sintetis
+trn_0401,yg dtg kls basis data bln ini urutin per nama dong,tampilkan,hadir,per_orang,sintetis
+trn_0402,% tidak hadir harian statistika,persentase,tidak_hadir,per_hari,sintetis
+trn_0403,tingkat kehadiran NLP per hari minggu ini dlm persen,persentase,hadir,per_hari,sintetis
+trn_0404,selamat pagi,lainnya,na,na,sintetis
+trn_0405,jumlah hadir per orang di kelas jarkom minggu ini,hitung,hadir,per_orang,sintetis
+trn_0406,Mohon buatkan rekap persentase keterlambatan untuk setiap mahasiswa di kelas Basis Data,persentase,terlambat,per_orang,sintetis
+trn_0407,total hadir per mata kuliah semester ini,hitung,hadir,per_kelas,sintetis
+trn_0408,tiap mahasiswa udh punya brp data presensi di kalkulus,hitung,semua,per_orang,sintetis
+trn_0409,"saya dosen grafis, apakah hana datang terlambat ke kelas saya pagi ini?",cek,terlambat,tidak_ada,sintetis
+trn_0410,Mohon informasikan total catatan presensi yang masuk kemarin.,hitung,semua,tidak_ada,sintetis
+trn_0411,% hadir tiap anak di kls grafis,persentase,hadir,per_orang,sintetis
+trn_0412,brp persen mhs yg telat di CV minggu ini,persentase,terlambat,tidak_ada,sintetis
+trn_0413,catatan presensi andi bulan ini per pertemuan,tampilkan,semua,per_hari,sintetis
+trn_0414,saya ingin melihat data kehadiran lengkap masing-masing kelas minggu lalu,tampilkan,semua,per_kelas,sintetis
+trn_0415,persentase kesiangan per mhs jarkom semester ini,persentase,terlambat,per_orang,sintetis
+trn_0416,lina tidak datang di kls fisika tgl 2 des?,cek,tidak_hadir,tidak_ada,sintetis
+trn_0417,Mohon buatkan rekap jumlah keterlambatan untuk setiap mahasiswa di kelas Basis Data,hitung,terlambat,per_orang,sintetis
+trn_0418,apakah Andi tidak hadir di kelas Kalkulus hari ini?,cek,tidak_hadir,tidak_ada,sintetis
+trn_0419,berapa kali tiap mhs hadir di NLP semester ini,hitung,hadir,per_orang,sintetis
+trn_0420,Mohon informasikan persentase kehadiran mahasiswa pada pertemuan Statistika kemarin.,persentase,hadir,tidak_ada,sintetis
+trn_0421,tingkat ketidakhadiran per mata kuliah dlm persen,persentase,tidak_hadir,per_kelas,sintetis
+trn_0422,hitung persentase keterlambatan kelas Kalkulus bulan ini,persentase,terlambat,tidak_ada,sintetis
+trn_0423,tingkat bolos tiap mahasiswa dlm persen bln ini,persentase,tidak_hadir,per_orang,sintetis
+trn_0424,brp bnyk yg dtg ke basis data hari ini,hitung,hadir,tidak_ada,sintetis
+trn_0425,tolong urutkan per tanggal daftar mahasiswa yang hadir bulan ini,tampilkan,hadir,per_hari,sintetis
+trn_0426,Saya ingin tahu persentase kehadiran pada setiap pertemuan kelas Grafis semester ini,persentase,hadir,per_hari,sintetis
+trn_0427,Mohon informasikan persentase mahasiswa yang terlambat pada pertemuan Basis Data hari ini.,persentase,terlambat,tidak_ada,sintetis
+trn_0428,total hadir per pertemuan kelas EA semester ini,hitung,hadir,per_hari,sintetis
+trn_0429,kelompokkan per kelas mahasiswa yang terlambat tanggal 2 desember,tampilkan,terlambat,per_kelas,sintetis
+trn_0430,Mohon informasikan nama mahasiswa yang alpa pada pertemuan Statistika kemarin.,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0431,tolong hitung total kehadiran per kelas bulan ini,hitung,hadir,per_kelas,sintetis
+trn_0432,cek yg dtg telat di kls CV td,tampilkan,terlambat,tidak_ada,sintetis
+trn_0433,tampilin mahasiswa yg masuk tanggal 2 desember,tampilkan,hadir,tidak_ada,sintetis
+trn_0434,tampilin yg tdk masuk kelas2ku minggu ini per kelas,tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0435,hari apa yg paling banyak hadirnya minggu ini,hitung,hadir,per_hari,sintetis
+trn_0436,kelas apa yang paling sering mahasiswanya telat,hitung,terlambat,per_kelas,sintetis
+trn_0437,udah ada data presensi kelas NLP hari ini belum,cek,semua,tidak_ada,sintetis
+trn_0438,hari apa yg persen bolosnya paling tinggi,persentase,tidak_hadir,per_hari,sintetis
+trn_0439,tiap mhs udh bolos brp kali semester ini,hitung,tidak_hadir,per_orang,sintetis
+trn_0440,list kesiangan jarkom per mahasiswa minggu ini,tampilkan,terlambat,per_orang,sintetis
+trn_0441,brp persen kehadiran masing2 matkul minggu ini,persentase,hadir,per_kelas,sintetis
+trn_0442,list telat kalkulus semester ini per nama,tampilkan,terlambat,per_orang,sintetis
+trn_0443,tunjukin presensi dewi kemarin,tampilkan,semua,tidak_ada,sintetis
+trn_0444,tingkat telat tiap mahasiswa dlm persen bln ini,persentase,terlambat,per_orang,sintetis
+trn_0445,tolong tunjukkan data presensi bulan ini untuk tiap kelas,tampilkan,semua,per_kelas,sintetis
+trn_0446,"siapa aj yg tlt di NLP minggu lalu, urut per mhs",tampilkan,terlambat,per_orang,sintetis
+trn_0447,urutin kelas berdasarkan persen kehadiran,persentase,hadir,per_kelas,sintetis
+trn_0448,minggu kemarin siapa saja yang datang telat,tampilkan,terlambat,tidak_ada,sintetis
+trn_0449,list ga hadir jarkom per mahasiswa bln ini,tampilkan,tidak_hadir,per_orang,sintetis
+trn_0450,jumlah hadir kls EA tgl 2 des,hitung,hadir,tidak_ada,sintetis
+trn_0451,"saya dosen fisika, berapa persen mahasiswa yang datang terlambat semester ini",persentase,terlambat,tidak_ada,sintetis
+trn_0452,hitung jumlah catatan presensi setiap mahasiswa semester ini,hitung,semua,per_orang,sintetis
+trn_0453,"saya dosen fisika, berapa persen mahasiswa yang tidak hadir semester ini",persentase,tidak_hadir,tidak_ada,sintetis
+trn_0454,daftar yg telat td pagi di tiap kelas,tampilkan,terlambat,per_kelas,sintetis
+trn_0455,berapa kali citra telat semester ini,hitung,terlambat,tidak_ada,sintetis
+trn_0456,Mohon buatkan rekap persentase kehadiran untuk setiap mahasiswa di kelas Basis Data,persentase,hadir,per_orang,sintetis
+trn_0457,"riwayat kehadiran semua kelas bulan ini, per kelas ya",tampilkan,semua,per_kelas,sintetis
+trn_0458,yg ga dateng ke kelasku tgl 2 des sp aja,tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0459,persentase absen andi di jarkom,persentase,tidak_hadir,tidak_ada,sintetis
+trn_0460,nomor hp andi berapa,lainnya,na,na,sintetis
+trn_0461,persentase kesiangan per kelas tanggal 3 desember,persentase,terlambat,per_kelas,sintetis
+trn_0462,jumlah alpa per orang di kelas fisika minggu ini,hitung,tidak_hadir,per_orang,sintetis
+trn_0463,jumlah rekaman presensi per tanggal bulan ini,hitung,semua,per_hari,sintetis
+trn_0464,brp data absen yg masuk tiap matkul hari ini,hitung,semua,per_kelas,sintetis
+trn_0465,saya mau lihat riwayat datang terlambat per mahasiswa di kelas fisika,tampilkan,terlambat,per_orang,sintetis
+trn_0466,hitung persentase ketidakhadiran setiap kelas bulan ini,persentase,tidak_hadir,per_kelas,sintetis
+trn_0467,kelas mana yg paling banyak telatnya bulan ini,hitung,terlambat,per_kelas,sintetis
+trn_0468,"Saya dosen Jarkom, tolong tunjukkan siapa saja yang datang hari ini",tampilkan,hadir,tidak_ada,sintetis
+trn_0469,brp kali tiap mahasiswa dateng telat ke kelasku,hitung,terlambat,per_orang,sintetis
+trn_0470,brp % yg telat tadi,persentase,terlambat,tidak_ada,sintetis
+trn_0471,kehadiran budi udh brp persen,persentase,hadir,tidak_ada,sintetis
+trn_0472,"yg masuk hari ini siapa aja, pisahin per matkul",tampilkan,hadir,per_kelas,sintetis
+trn_0473,"yg telat minggu ini siapa aja, kelompokin per orang",tampilkan,terlambat,per_orang,sintetis
+trn_0474,apakah Budi hadir di kelas Kalkulus hari ini?,cek,hadir,tidak_ada,sintetis
+trn_0475,"siapa aja yg masuk minggu ini, kelompokin per orang ya",tampilkan,hadir,per_orang,sintetis
+trn_0476,presensi statistika tiap hari minggu lalu,tampilkan,semua,per_hari,sintetis
+trn_0477,% bolos per kelas semester ini,persentase,tidak_hadir,per_kelas,sintetis
+trn_0478,daftar mhs telat jarkom tiap harinya,tampilkan,terlambat,per_hari,sintetis
+trn_0479,tolong tampilkan mahasiswa yang terlambat di kelas NLP setiap hari minggu ini,tampilkan,terlambat,per_hari,sintetis
+trn_0480,berapa kali budi ga masuk semester ini,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0481,brp org yg bolos tiap matkul hari ini,hitung,tidak_hadir,per_kelas,sintetis
+trn_0482,citra telatnya udh brp persen,persentase,terlambat,tidak_ada,sintetis
+trn_0483,siapa aj yg hadir td pagi tiap kelas,tampilkan,hadir,per_kelas,sintetis
+trn_0484,Mohon informasikan jumlah mahasiswa yang datang terlambat pada pertemuan Statistika kemarin.,hitung,terlambat,tidak_ada,sintetis
+trn_0485,tingkat keterlambatan per pertemuan kls grafis dlm persen,persentase,terlambat,per_hari,sintetis
+trn_0486,Mohon informasikan jumlah mahasiswa yang alpa pada pertemuan Statistika kemarin.,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0487,data absen CV minggu ini kelompokin per orang,tampilkan,semua,per_orang,sintetis
+trn_0488,tolong bandingkan tingkat keterlambatan antar kelas dalam persen,persentase,terlambat,per_kelas,sintetis
+trn_0489,tolong tampilkan daftar mahasiswa yang hadir di kelas Kalkulus hari ini,tampilkan,hadir,tidak_ada,sintetis
+trn_0490,tolong urutkan per mahasiswa catatan keterlambatan di kelas CV bulan ini,tampilkan,terlambat,per_orang,sintetis
+trn_0491,rio ga hadir di grafis kemarin kan,cek,tidak_hadir,tidak_ada,sintetis
+trn_0492,tolong tunjukkan ketidakhadiran minggu ini per kelas,tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0493,hitung berapa mahasiswa yang hadir di kelas NLP setiap hari minggu lalu,hitung,hadir,per_hari,sintetis
+trn_0494,Mohon tampilkan jumlah catatan presensi setiap kelas yang saya ampu bulan ini,hitung,semua,per_kelas,sintetis
+trn_0495,"kelas NLP kmrn sepi bgt, siapa aj yg ga dtg",tampilkan,tidak_hadir,tidak_ada,sintetis
+trn_0496,saya mau lihat daftar hadir per mahasiswa untuk kelas jarkom minggu lalu,tampilkan,hadir,per_orang,sintetis
+trn_0497,keterlambatan per kelas dlm persen dong,persentase,terlambat,per_kelas,sintetis
+trn_0498,saya ingin membandingkan persen mahasiswa terlambat di masing-masing kelas,persentase,terlambat,per_kelas,sintetis
+trn_0499,kelas mana yg persen kehadirannya paling tinggi,persentase,hadir,per_kelas,sintetis
+trn_0500,hari apa yg persen kehadirannya paling rendah minggu ini,persentase,hadir,per_hari,sintetis
+trn_0501,brp org yg tlt tiap matkul hari ini,hitung,terlambat,per_kelas,sintetis
+trn_0502,tingkat keterlambatan per mata kuliah dlm persen,persentase,terlambat,per_kelas,sintetis
+trn_0503,% telat tiap anak kls grafis,persentase,terlambat,per_orang,sintetis
+trn_0504,kelompokkan per kelas mahasiswa yang bolos tanggal 1 desember,tampilkan,tidak_hadir,per_kelas,sintetis
+trn_0505,total bolos per mahasiswa NLP,hitung,tidak_hadir,per_orang,sintetis
+trn_0506,hitung berapa mahasiswa yang tidak hadir di setiap kelas kemarin,hitung,tidak_hadir,per_kelas,sintetis
+trn_0507,persentase absen per kelas tanggal 1 desember,persentase,tidak_hadir,per_kelas,sintetis
+trn_0508,total presensi per pertemuan kelas grafis,hitung,semua,per_hari,sintetis
+trn_0509,yg absen hari ini di kelas CV ada berapa,hitung,tidak_hadir,tidak_ada,sintetis
+trn_0510,rekap presensi kelas NLP semester ini urut per mahasiswa,tampilkan,semua,per_orang,sintetis

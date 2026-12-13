@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.bin
+*.safetensors
+.env
+data/presensi_dummy.db

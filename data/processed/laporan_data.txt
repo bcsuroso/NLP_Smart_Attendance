@@ -1,0 +1,16 @@
+Data latih AI mentah                 : 604
+Dibuang (duplikat persis)            : 0
+Dibuang (mirip test, >= 0.85)       : 2
+    - minggu lalu kayaknya banyak yg nggak dateng, totalnya brp
+    - brp org yg telat minggu lalu
+Data latih AI bersih                 : 602
+
+train.csv            : 511
+val.csv              : 91
+test_kuesioner.csv   : 99 (berisi 5 kalimat kombinasi held-out)
+Seed                 : 42
+
+Distribusi label train (%):
+  operasi: {'tampilkan': 32.1, 'hitung': 29.5, 'persentase': 23.9, 'cek': 7.8, 'lainnya': 6.7}
+  status: {'tidak_hadir': 26.2, 'hadir': 25.6, 'terlambat': 23.7, 'semua': 17.8, 'na': 6.7}
+  pengelompokan: {'tidak_ada': 29.5, 'per_orang': 21.9, 'per_kelas': 21.7, 'per_hari': 20.2, 'na': 6.7}
