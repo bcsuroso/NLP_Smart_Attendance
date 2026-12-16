@@ -8,3 +8,7 @@ checkpoints/*
 *.safetensors
 .env
 data/presensi_dummy.db
+app/mock_attendance.db
+app/test_log.csv
+data/mock_attendance.db
+*.zip
