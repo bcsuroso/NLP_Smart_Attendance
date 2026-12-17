@@ -64,6 +64,45 @@ Pada run utama (seed 42), Model 3 mencapai exact match **77,8%** (salah di 22 da
 
 ---
 
+## Log Keputusan
+
+| No | Tahap | Keputusan | Alternatif yang Ditolak | Alasan | Bukti |
+|:--:|-------|-----------|------------------------|--------|-------|
+| 1 | Data | Test dari kuesioner manusia, train dari data sintetis | Kuesioner sebagai data latih | 99 kalimat terlalu sedikit untuk melatih, tetapi paling jujur untuk menguji bahasa pengguna | Jarak validasi (sekitar 0,97) dan test (sekitar 0,80) menunjukkan gaya manusia memang berbeda |
+| 2 | Data | Label test berdasarkan isi kalimat | Kunci situasi kuesioner | Responden sering menulis maksud berbeda dari situasinya | Hanya sekitar 64% jawaban sesuai maksud situasi |
+| 3 | Data | Jawaban kosong, salinan soal, dan bukan pertanyaan dibuang | Semua jawaban dipakai | Bukan pertanyaan ke sistem, tidak bisa dilabeli | 7 dari 106 jawaban dibuang, tersisa 99 |
+| 4 | Data | Kalimat latih yang mirip test dibuang (v1 0,85, v2 0,75) | Tanpa filter | Mencegah kebocoran; data v2 dirancang dari error test sehingga filternya lebih ketat | 8 kalimat dibuang (`laporan_data.txt`) |
+| 5 | Label | Tiga dimensi: operasi, status, pengelompokan | Satu label intent gabungan | 12 label cukup untuk 48 kombinasi; kombinasi baru tetap bisa dirakit | Held-out 5/5 vs 0/5; uji komposisional 55 sampai 64% vs 0% |
+| 6 | Label | Label `na` untuk status dan pengelompokan kalimat `lainnya`, diabaikan di loss dan metrik | Label “lainnya” di tiap dimensi | Kalimat di luar domain tidak punya status atau pengelompokan | 48 kalimat `lainnya` di train |
+| 7 | Label | Aturan kombinasi: cek hanya tanpa pengelompokan, persentase tidak dengan semua | Semua 64 kombinasi dianggap sah | Kombinasi itu tidak bermakna (persentase dari semua catatan selalu 100%) | 48 kombinasi valid + `lainnya` = 49 |
+| 8 | Label | Satu kombinasi (hitung + terlambat + per_hari) disisihkan dari train | Semua kombinasi masuk train | Menguji generalisasi ke kombinasi yang belum pernah dilihat | 5 kalimat test berisi kombinasi ini |
+| 9 | Preprocessing | Tanpa hapus stopword dan tanpa kamus normalisasi singkatan | Hapus stopword, kamus singkatan | Kata pendek (“berapa”, “siapa”, “per”) menentukan label; kamus tidak pernah lengkap | Model 2 dan 3 sama baiknya pada kalimat rapi dan tidak rapi |
+| 10 | Preprocessing | `max_len` 64 token | 128 | Kalimat terpanjang 28 kata; 64 cukup dan lebih cepat | Statistik panjang kalimat (EDA) |
+| 11 | Split | Train/val 85/15 stratified per kombinasi, seed 42 | Split acak | Setiap kombinasi terwakili di validasi | 651 train, 115 val |
+| 12 | Model | BiLSTM dua arah + max-pooling sebagai Model 1 | LSTM satu arah, state terakhir | Konteks dua arah; kata kunci bisa di posisi mana pun | Baseline 48,5% exact match, OOV 15,9% |
+| 13 | Model | IndoBERT-base, fine-tuning penuh, label gabungan sebagai Model 2 | Encoder dibekukan; langsung multi-head | Pretraining dan subword mengatasi OOV; label gabungan agar adil dengan Model 1 | 75,8% exact match, held-out 0/5 |
+| 14 | Model | Model 3: IndoBERT-lite + Char-CNN + tiga kepala | IndoBERT-base multi-head | Modul harus kecil untuk Tugas Akhir; Char-CNN untuk typo; tiga kepala untuk kombinasi baru | 11,7 juta parameter, setara IndoBERT-base (76,8 ± 1,2 vs 75,4 ± 2,2) |
+| 15 | Model | Decoding terbatas ke 49 kombinasi valid | Argmax tiap kepala | Keluaran harus selalu valid untuk query builder | Akurasi sama (terbatas vs bebas hampir identik); dipertahankan untuk menjamin validitas |
+| 16 | Training | Learning rate berbeda: 2e-3, 3e-5, 5e-5 | Satu learning rate untuk semua | BiLSTM dari nol butuh langkah besar; IndoBERT butuh langkah kecil agar pretraining tidak rusak | Log training: loss ketiga model turun dan val macro-F1 naik sampai early stopping |
+| 17 | Training | Early stopping pada macro-F1 validasi | Jumlah epoch tetap | Mencegah overfitting; test tidak dipakai untuk memilih model | Model 3 berhenti di epoch 8, ablasi di epoch 10 |
+| 18 | Evaluasi | Exact match + macro-F1 per dimensi | Accuracy saja | Data test tidak seimbang; SQL hanya benar kalau ketiga dimensi benar | `tidak_ada` sekitar 65% test |
+| 19 | Evaluasi | Test berisik sebagai test kedua | Hanya test kuesioner | Mengukur ketahanan typo secara terpisah | Perbedaan model lebih jelas di test berisik |
+| 20 | v2 | Data tambahan 170 kalimat per pola kesalahan v1 | Menambah data acak | Menyasar kelemahan nyata: kalimat pendek, pengelompokan tersirat, “absen”, typo kata kunci | +7 poin exact match (ablasi tanpa augmentasi) |
+| 21 | v2 | Satu label data latih diperbaiki (“kenapa kelas saya sepi”) | Dibiarkan | Bertentangan dengan aturan label test (keluhan kelas sepi = tampilkan tidak_hadir) | `catatan_perbaikan_data.md` |
+| 22 | v2 | Label test tidak diubah | Merapikan label test | Mengubah kunci setelah melihat kesalahan model membuat evaluasi tidak jujur | v1 dan v2 dinilai dengan kunci yang sama |
+| 23 | v2 | Augmentasi typo 3 salinan per kalimat, hanya train, seed berbeda dari test berisik | Tanpa augmentasi; augmentasi yang sama dengan test berisik | Char-CNN saja tidak cukup di v1; seed berbeda agar tidak meniru test | +13,9 poin di test berisik, 5 dari 5 seed |
+| 24 | Analisis | Ablasi tanpa Char-CNN dan tanpa augmentasi | Tanpa ablasi | Memisahkan kontribusi tiap komponen | Augmentasi terbukti, Char-CNN cenderung membantu |
+| 25 | Analisis | Multi-seed (5 seed) | Satu run | Selisih antar model hanya 1 sampai 2 kalimat | Model 3 vs IndoBERT-base setara di kalimat rapi, lebih tahan typo |
+| 26 | Analisis | Uji komposisional: 10 kombinasi disisihkan bergiliran | Hanya 1 kombinasi held-out | 5 kalimat terlalu sedikit untuk klaim generalisasi | 84 kalimat manusia; kemampuan dari desain multi-head, bukan ukuran encoder |
+| 27 | Sistem | Slot (nama, kelas, waktu) dengan aturan | Model NER | Nama dan kelas dari daftar tetap, tanggal harus dihitung dari kalender | Semua contoh slot di demo terbaca benar; NER dicatat sebagai pengembangan |
+| 28 | Sistem | SQL dirakit dari potongan tetap, nilai lewat parameter, database read-only | LLM menulis SQL langsung | Teks pengguna tidak pernah masuk ke SQL; tidak bisa mengubah data | Percobaan menyisipkan SQL lewat teks tidak berpengaruh |
+| 29 | Sistem | Hak akses per dosen | Semua pengguna melihat semua kelas | Dosen hanya berhak atas kelasnya sendiri | Pertanyaan tentang kelas lain ditolak |
+| 30 | Aplikasi | Tanya balik saat keyakinan di bawah 60% | Selalu menjalankan tebakan teratas | Sisa kesalahan kebanyakan kalimat ambigu; lebih baik bertanya daripada salah | 3 interpretasi teratas ditawarkan |
+| 31 | Aplikasi | Data presensi bayangan (fiktif) | Data presensi asli | Tidak ada isu privasi saat diuji orang lain | 20 mahasiswa, 6 kelas, 3 dosen fiktif |
+| 32 | Aplikasi | Log penilaian Benar/Salah | Tanpa log | Menjadi calon test set baru dari pengguna yang belum pernah dilihat model | `app/test_log.csv` |
+
+---
+
 ## Kesimpulan
 
 - **Transformer pretrained jauh lebih baik dari BiLSTM dari nol** (75,4% vs 53,3% exact match). BiLSTM terhambat oleh 15,9% kata uji yang tidak ada di kosakata latihnya (OOV).
@@ -93,6 +132,10 @@ Pengembangan berikutnya yang paling relevan adalah mengumpulkan test set baru da
     ├── UAS_NLP.ipynb       # Notebook versi awal
     └── UAS_NLP_v2.ipynb    # Notebook versi 2
 ```
+---
+
+## Link Repository GitHub
+https://github.com/bcsuroso/NLP_Smart_Attendance/tree/main
 
 ---
 
